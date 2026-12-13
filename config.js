@@ -1,0 +1,2 @@
+/* برای همگام‌سازی آنلاین، اطلاعات پروژه Supabase را وارد کنید. کلید service_role را هرگز اینجا قرار ندهید. */
+window.MOSALAS_CONFIG={supabaseUrl:"YOUR_SUPABASE_PROJECT_URL",supabaseAnonKey:"YOUR_SUPABASE_ANON_KEY"};
