@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101a2b">
+<title>میز خدمات | کافی‌نت مثلث</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script>
+</head>
+<body><div class="shell">
+<header><a class="brand" href="#"><span class="logo">م</span><span><b>کافی‌نت مثلث</b><small>میز خدمات و دسترسی سریع</small></span></a><div class="head-actions"><span id="sync">در حال بررسی...</span><button id="manage" class="btn ghost">⚙ مدیریت لینک‌ها</button></div></header>
+<section class="hero"><div><span class="eyebrow">MOSALAS SERVICE DESK</span><h1>همه سامانه‌ها، <em>یک‌جا.</em></h1><p>دسترسی سریع و منظم به سامانه‌های پرکاربرد خدماتی و دولتی</p><small>● پنل اختصاصی کافی‌نت مثلث</small></div><div class="hero-logo">م</div></section>
+<main><div class="toolbar"><input id="search" type="search" placeholder="جستجوی نام سامانه یا دسته‌بندی..."><div id="filters"></div></div><div class="section-title"><h2>سامانه‌های کاربردی</h2><span id="count"></span></div><div id="grid" class="grid"></div><p id="empty" class="empty" hidden>موردی پیدا نشد.</p></main>
+<footer><span>© کافی‌نت مثلث</span><span>دسترسی سریع، ساده و مطمئن</span></footer></div>
+<div id="modal" class="modal" hidden><div class="shade" data-close></div><section class="dialog"><div class="dialog-head"><div><span class="eyebrow">CONTROL PANEL</span><h2>مدیریت سامانه‌ها</h2></div><button id="close" class="x">×</button></div>
+<div id="login" hidden><p class="notice">برای مدیریت لینک‌ها با حساب مدیر وارد شوید.</p><label>ایمیل<input id="email" type="email" autocomplete="username"></label><label>رمز عبور<input id="password" type="password" autocomplete="current-password"></label><button id="loginBtn" class="btn primary">ورود به پنل</button><p id="authMsg"></p></div>
+<div id="panel" hidden><div class="panel-top"><span id="identity">مدیریت لینک‌ها</span><button id="logout" class="btn ghost small">خروج</button></div>
+<form id="linkForm"><input id="editId" type="hidden"><div class="fields"><label>نام سامانه *<input id="name" required maxlength="60" placeholder="مثلاً سامانه ثنا"></label><label>آدرس لینک *<input id="url" required type="url" dir="ltr" placeholder="https://example.ir"></label><label>دسته‌بندی<select id="category"><option>خدمات قضایی</option><option>خدمات خودرو</option><option>یارانه و معیشت</option><option>خدمات ملکی</option><option>خدمات بانکی</option><option>خدمات دولتی</option><option>سایر</option></select></label><label>آیکون<input id="icon" maxlength="4" value="🔗"></label></div><button class="btn primary" id="save">＋ افزودن سامانه</button> <button type="button" id="cancel" class="btn ghost" hidden>انصراف</button></form>
+<div class="list-title"><b>فهرست لینک‌ها</b><span id="adminCount"></span></div><div id="adminList"></div><div class="backup"><button id="export" class="btn ghost small">خروجی پشتیبان JSON</button><label class="btn ghost small">بازیابی پشتیبان<input id="import" type="file" accept="application/json" hidden></label></div></div>
+<p id="localNotice" class="notice warning" hidden>حالت محلی: اطلاعات فقط در همین مرورگر ذخیره می‌شود. برای همگام‌سازی بین دستگاه‌ها، Supabase را مطابق README تنظیم کنید.</p>
+</section></div><div id="toast" class="toast"></div><script src="app.js"></script></body></html>
